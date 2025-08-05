@@ -163,6 +163,7 @@ elif app.platform == "linux":
         f"{Path.home()}/.local/share/applications",
         "/var/lib/flatpak/exports/share/applications",
         "/var/lib/snapd/desktop/applications",
+        f"{Path.home()}/.nix-profile/share/applications",
     ]
     xdg_data_dirs = os.environ.get("XDG_DATA_DIRS")
     if xdg_data_dirs is not None:
