@@ -189,7 +189,7 @@ elif app.platform == "linux":
                                 exec_key = config["Desktop Entry"]["Exec"]
                                 # remove extra quotes from exec
                                 if exec_key[0] == '"' and exec_key[-1] == '"':
-                                    exec_key = re.sub('"', "", exec_key)
+                                    exec_key = exec_key[1:-1]
                                 # remove field codes and add full path if necessary
                                 if exec_key[0] == "/":
                                     items[name_key] = re.sub(args_pattern, "", exec_key)
